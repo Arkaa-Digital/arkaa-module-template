@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "cli": { "analytics": false },
+  "projects": {
+    "sample": {
+      "projectType": "application",
+      "root": "",
+      "sourceRoot": "src",
+      "architect": {
+        "build": {
+          "builder": "@angular-architects/native-federation:build",
+          "options": { "target": "sample:application" }
+        },
+        "application": {
+          "builder": "@angular/build:application",
+          "options": {
+            "browser": "src/main.ts",
+            "index": "src/index.html",
+            "tsConfig": "tsconfig.json",
+            "outputPath": "dist/sample"
+          }
+        }
+      }
+    }
+  }
+}
