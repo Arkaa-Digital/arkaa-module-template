@@ -28,7 +28,7 @@ jobs:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
           repository: Arkaa-Digital/arkaa-platform
-          ref: 852e6eb810851970df00be14f374dbe3753b22c3
+          ref: f71b22f7bf9d093759517accc79a5fc08787d7a2
           token: ${{ secrets.PLATFORM_READ_TOKEN }}
           persist-credentials: false
           path: .platform
@@ -44,7 +44,7 @@ jobs:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v6
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
         with:
           node-version: '24'
           cache: npm

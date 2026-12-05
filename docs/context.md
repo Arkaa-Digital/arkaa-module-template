@@ -2,11 +2,11 @@
 
 TPL-001 provides a buildable sample manifest, versioned contracts, backend artifacts,
 boundary tests, schema baseline, remote routes and widgets, and empty seed collections.
-The backend imports the CORE-001 snapshot BOM. The remote follows the merged WEB-001
+The backend imports the platform snapshot BOM (main after CORE-003). The remote follows the merged WEB-001
 route export. The next story will automate module creation from this template.
 
 Backend verification requires Java 25 and the snapshot BOM and shared kernel installed
-from platform revision `852e6eb810851970df00be14f374dbe3753b22c3`.
+from platform revision `f71b22f7bf9d093759517accc79a5fc08787d7a2`.
 From a platform checkout at that revision, run
 `mvn -pl arkaa-bom,shared-kernel -am install`. Then run `mvn verify` here.
 Repository verification uses a read-only `PLATFORM_READ_TOKEN` scoped to the private
