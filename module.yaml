@@ -1,0 +1,13 @@
+code: SAMPLE
+name: Sample Module
+version: 0.1.0-SNAPSHOT
+core-version: '[0.1.0-SNAPSHOT,0.2.0)'
+depends-on: []
+permissions: []
+menus: []
+events:
+  produces: []
+  consumes: []
+config-keys: []
+masters: []
+licence-sku: SAMPLE

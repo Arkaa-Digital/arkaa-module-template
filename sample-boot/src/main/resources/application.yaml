@@ -1,0 +1,4 @@
+spring:
+  flyway:
+    schemas: sampleservice
+    default-schema: sampleservice

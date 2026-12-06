@@ -1,5 +1,8 @@
-# arkaa-module-template
+# Arkaa module template
 
-Template and generator for every module repo
+Use this repository as the starting point for an independently built and deployed
+Arkaa module. The sample provides public contracts, a hexagonal backend, a
+standalone service, a federated UI, and schema and seed starting points.
 
-Primary agent lane: `codex`. Rules: [AGENTS.md](AGENTS.md).
+Use [the build and verification instructions](docs/context.md) and
+[the module specification outline](spec/README.md).
