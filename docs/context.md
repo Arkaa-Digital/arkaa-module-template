@@ -3,7 +3,7 @@
 TPL-001 provides a buildable sample manifest, versioned contracts, backend artifacts,
 boundary tests, schema baseline, remote routes and widgets, and empty seed collections.
 The backend imports the platform snapshot BOM (main after CORE-003). The remote follows the merged WEB-001
-route export. The next story will automate module creation from this template.
+route export. Module creation is documented in the repository README.
 
 Backend verification requires Java 25 and the snapshot BOM and shared kernel installed
 from platform revision `f71b22f7bf9d093759517accc79a5fc08787d7a2`.
