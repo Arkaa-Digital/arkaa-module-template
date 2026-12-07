@@ -68,7 +68,7 @@ renamed_paths = {"sample": slug, "SampleApplication.java": class_prefix + "Appli
 renamed_paths.update({f"sample-{part}": f"{slug}-{part}" for part in ("api", "boot", "core", "ui")})
 
 for path in sorted(root.rglob("*"), key=lambda entry: len(entry.parts), reverse=True):
-    if path.is_file() and not path.is_symlink() and path.name not in {"AGENTS.md", "CLAUDE.md"}:
+    if path.is_file() and not path.is_symlink() and path.name not in {"CONTRIBUTING.md"}:
         relative = path.relative_to(root).as_posix()
         try:
             source = path.read_text(encoding="utf-8")
