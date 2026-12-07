@@ -22,3 +22,7 @@ Omit `--dry-run` to create and push a private repository in Arkaa-Digital.
 Publishing requires repository creation and push access. Configure the generated
 repository's platform read access as described in its context before opening
 its first pull request.
+
+## Licence
+
+Copyright Arkaa Digital. All rights reserved. See [LICENSE](LICENSE); public visibility grants no right to use this code.
